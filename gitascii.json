@@ -11614,6 +11614,126 @@
       "locked": false,
       "visible": true,
       "zIndex": 7
+    },
+    {
+      "instanceId": "widget_94268bba-2ef7-4648-acb3-04e2aafa13a8",
+      "widgetId": "pokemon-card",
+      "name": "Pokemon-card Widget",
+      "position": {
+        "x": 80,
+        "y": 747
+      },
+      "size": {
+        "width": 300,
+        "height": 418
+      },
+      "config": {
+        "searchQuery": "corviknight",
+        "searchCards": [
+          {
+            "id": "sv09-108",
+            "name": "Hop's Corviknight",
+            "image": "https://assets.tcgdex.net/en/sv/sv09/108/low.png"
+          },
+          {
+            "id": "swsh5-109",
+            "name": "Corviknight V",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh5/109/low.png"
+          },
+          {
+            "id": "swsh5-110",
+            "name": "Corviknight VMAX",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh5/110/low.png"
+          },
+          {
+            "id": "swsh1-135",
+            "name": "Corviknight",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh1/135/low.png"
+          },
+          {
+            "id": "sv02-148",
+            "name": "Corviknight",
+            "image": "https://assets.tcgdex.net/en/sv/sv02/148/low.png"
+          },
+          {
+            "id": "swsh5-156",
+            "name": "Corviknight V",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh5/156/low.png"
+          },
+          {
+            "id": "swsh3-156",
+            "name": "Corviknight",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh3/156/low.png"
+          },
+          {
+            "id": "swsh5-171",
+            "name": "Corviknight VMAX",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh5/171/low.png"
+          },
+          {
+            "id": "B1-175",
+            "name": "Corviknight",
+            "image": "https://assets.tcgdex.net/en/tcgp/B1/175/low.png"
+          },
+          {
+            "id": "swsh8-190",
+            "name": "Corviknight",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh8/190/low.png"
+          },
+          {
+            "id": "B1-246",
+            "name": "Corviknight",
+            "image": "https://assets.tcgdex.net/en/tcgp/B1/246/low.png"
+          },
+          {
+            "id": "swshp-SWSH200",
+            "name": "Corviknight V",
+            "image": "https://assets.tcgdex.net/en/swsh/swshp/SWSH200/low.png"
+          }
+        ],
+        "imageUrl": "https://assets.tcgdex.net/en/tcgp/B1/246/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/tcgp/B1/246/low.png",
+        "showTitle": false,
+        "hideBorder": true,
+        "hideDecorations": true,
+        "animationType": "none",
+        "animationPreviewKey": 8
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_57296295-409d-4e9d-911b-93f63e4c6378",
+      "widgetId": "gitfut-card",
+      "name": "Gitfut-card Widget",
+      "position": {
+        "x": 448,
+        "y": 747
+      },
+      "size": {
+        "width": 300,
+        "height": 420
+      },
+      "config": {
+        "transparentBackground": true,
+        "hideBorder": true,
+        "hideDecorations": true,
+        "showTitle": false,
+        "enableHolo": true,
+        "country": "ES",
+        "rotateX": 0,
+        "rotateY": 0,
+        "glareX": 50,
+        "glareY": 50,
+        "shineX": 50,
+        "shineY": 50,
+        "intensity": 1,
+        "scale": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8
     }
   ],
   "globalStyles": {
@@ -11630,7 +11750,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796114043552_98ibx",
-    "updatedAt": "2026-12-01T08:34:07.315Z"
+    "revision": "rev_1796114223075_h42w0",
+    "updatedAt": "2026-12-01T08:37:06.165Z"
   }
 }
