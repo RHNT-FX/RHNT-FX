@@ -24,7 +24,7 @@
       "widgetId": "languages",
       "name": "Languages Widget",
       "position": {
-        "x": 0,
+        "x": 8,
         "y": 386
       },
       "size": {
@@ -11600,11 +11600,11 @@
       "widgetId": "contribution-snake",
       "name": "Contribution-snake Widget",
       "position": {
-        "x": 0,
+        "x": 8,
         "y": 554
       },
       "size": {
-        "width": 800,
+        "width": 784,
         "height": 184
       },
       "config": {
@@ -11750,7 +11750,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796114223075_h42w0",
-    "updatedAt": "2026-12-01T08:37:06.165Z"
+    "revision": "rev_1796114268258_vmkyd",
+    "updatedAt": "2026-12-01T08:37:51.620Z"
   }
 }
